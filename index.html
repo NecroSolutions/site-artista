@@ -29,6 +29,7 @@
       background: linear-gradient(black, #1a1a1a);
     }
 
+
     .hero h1 {
       font-size: 40px;
       margin-bottom: 10px;
@@ -77,7 +78,7 @@
       margin-top: 40px;
     }
 
-    @media (max-width: 768px) {
+  @media (max-width: 768px) {
 
   .hero h1 {
     font-size: 26px;
@@ -100,6 +101,18 @@
 
 }
 
+.botao:hover {
+  background: #1ebe5d;
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .whatsapp-fixo span {
+    display: none;
+  }
+}
+
+
 .card {
   transition: 0.3s;
 }
@@ -107,7 +120,41 @@
 .card:hover {
   transform: translateY(-5px);
 }
- 
+
+.whatsapp-fixo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.whatsapp-fixo i {
+  font-size: 20px;
+}
+
+.whatsapp-fixo:hover {
+  background: #1ebe5d;
+  transform: scale(1.05);
+}
+
+.insta-fixo:hover {
+  transform: scale(1.1);
+  background: #c72c61;
+}
+
+.insta-fixo {
+  transition: 0.3s;
+}
   </style>
 </head>
 
@@ -118,13 +165,13 @@
 </header>
 
 <section class="hero">
-  <h1>Educadora e artista Marilha Bittencourt</h1>
-  <p>Arte criativa que transforma ambientes e encanta crianças</p>
+  <h1>Arte e recreação que encantam crianças e transformam eventos</h1>
+  <p>Experiências criativas que transformam festas e encantam crianças</p>
   <p>Oficinas educativas (música, inglês e cultura de Paz) </p>
   <p>Recreação: oficinas de slime, massinha e lembrancinhas</p>
 
-  <a class="botao" href="https://wa.me/5196032529">
-    Agendar pelo WhatsApp
+  <a class="botao" href="https://wa.me/555196032529">
+    Agendar agora pelo WhatsApp
   </a>
 
   <a href="https://www.instagram.com/marilhacomlh/" class="insta-fixo" target="_blank">
@@ -150,7 +197,7 @@
 
   <div class="card">
     <h3>Pintura facial</h3>
-    <p>R$ 70$ a hora + locomoção</p>
+    <p>R$ 70/hora + locomoção</p>
   </div>
 
   <div class="card">
@@ -159,10 +206,20 @@
   </div>
 
   <div class="card">
-    <h3>Pituras em paredes</h3>
+    <h3>Pinturas em paredes</h3>
     <p>Depende do trabalho e do desenho</p>
   </div>
 </section>
+
+<footer>
+  © 2023 📸 @marilhacomlh
+</footer>
+<a href="https://wa.me/555196032529" class="whatsapp-fixo" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+  <span>Fale conosco</span>
+</a>
+</body>
+</html>
 
 <footer>
   © 2023 📸 @marilhacomlh
